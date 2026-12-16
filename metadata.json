@@ -1,0 +1,6 @@
+{
+  "name": "TEAM RULE 05 · AI·에듀테크 활용 약속",
+  "description": "중학생이 디벗으로 참여하는 5대 핵심 가치 AI·에듀테크 활용 약속 및 다짐서 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
